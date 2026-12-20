@@ -80,6 +80,9 @@ npm run build
 Deploy the project with `vercel.json` included. When no server API is detected, `src/engine/apiClient.ts` automatically falls back to browser storage so the full workflow remains usable offline, with MySQL `.sql` export available for migrating data later.
 
 ## Environment Variables
+<img width="1920" height="1080" alt="Screenshot 2026-12-20 182632" src="https://github.com/user-attachments/assets/2c7c7142-49c8-4ff9-8717-508bd1f91c0e" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-20 182622" src="https://github.com/user-attachments/assets/c57f16b2-9dc1-46bc-8111-1a4cc4d1f82a" />
+
 
 Copy `.env.example` to `.env` if needed:
 
