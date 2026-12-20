@@ -1,0 +1,6 @@
+{
+  "name": "AquaCare — Laundry Management System",
+  "description": "Web-based laundry queue simulation and POS management system with English, Tagalog, and Bisaya support and Light/Night mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
